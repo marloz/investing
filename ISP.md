@@ -140,7 +140,7 @@ For now I will not spend much time describing this as it is still quite far away
 
 - Half month expenses in physical cash
 - Current month expenses in bank account
-- 6 month expenses in EUR money market (split across two independent providers)
+- 12 month expenses in EUR money market (split across two independent providers)
 - Credit card (10k limit)
 - Main investment portfolio (last resort, in general should be avoided, unless explicitly withdrawing as e.g. planned child expenses)
 
@@ -176,6 +176,9 @@ Generally larger positions (>10%) should be in funds with at least $100M AUM, fu
 Annual review of this document should be performed preferably after New Year to assess if goals, allocations and rules still apply or need modification. Use changelog to track what changes were made and rationale behind it.
 
 ## Changelog
+
+### 2026-12-23
+- Annual review. No changes to target allocation. MAN AHL MAET combines trend following with a stacked MSCI World implementation and looks interesting, but I will wait for more performance and holdings details before considering it. It may eventually lead to gradually reducing AVWS and XDEM by 5-10% each, rather than making an immediate allocation change. The liquidity/emergency fund is actually 12 months of expenses, rather than 6 months as described in this document, consistent with the statement in the objectives. The rest of the allocation and planning rules remain generally accurate. My savings rate appears somewhat lower due to additional child expenses and more support for my wife, but I am not changing the stated assumptions for now. I stayed disciplined and followed the plan without ad hoc changes. The recent market correction did not affect me; I do not even know the current balance because I spent several months building the emergency fund instead of contributing to the portfolio.
 
 ### 2026-02-22
 - Allocation changes - increased DBMF to 10%, sold agg bunds. Emergency fund  +  TIPS now serve liquidity, DBMF + gold protect from tail risks. Added more explanation of assets class, which I currently don't use but am considering, especially with potential addition of return stacked products and liquidation of XDEM. 
